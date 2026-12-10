@@ -1,0 +1,24 @@
+{
+  "upload_type": "dataset",
+  "title": "Replication package: Explainable artificial intelligence for FinTech adoption, consumer segmentation, digital payment behavior and algorithmic fairness in emerging economies",
+  "creators": [
+    {
+      "name": "Bani Hani, Mohammad",
+      "affiliation": "Independent Researcher, Amman, Jordan",
+      "orcid": "0009-0000-6943-1253"
+    }
+  ],
+  "description": "Replication materials for a study of FinTech adoption in 79 emerging economies using Global Findex 2025 microdata (79,361 adults). The package includes the consumer segment of each adult in the final sample (keyed by the Findex respondent identifier), the World Development Indicators and Worldwide Governance Indicators used as country controls, sample definitions, a variable dictionary, aggregate results in CSV, the figures, the Python code for segmentation, LightGBM prediction, SHAP explanations and the fairness audit, and Stata 14 code for the fixed-effects logit. The Findex microdata are owned by the World Bank and are not redistributed; users obtain them from the World Bank Microdata Library (https://doi.org/10.48529/bk9n-8r43).",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "FinTech adoption",
+    "digital payments",
+    "explainable artificial intelligence",
+    "algorithmic fairness",
+    "consumer segmentation",
+    "financial inclusion",
+    "Global Findex"
+  ],
+  "version": "1.1"
+}

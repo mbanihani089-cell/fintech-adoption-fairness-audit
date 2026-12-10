@@ -46,7 +46,7 @@ All files in `results/` and `figures/` are aggregates (by country, region, segme
 1. Download from the World Bank Microdata Library, after accepting its terms, and place in `raw/`:
    - `WLD_2024_FINDEX_v02_M_STATA14.zip` (Global Findex 2025)
    - `WLD_2021_FINDEX_v03_M_Stata.zip` (Global Findex 2021)
-2. Install the packages in `code/requirements.txt` (Python 3.13 was used).
+2. Install the packages in `requirements.txt` (Python 3.13 was used).
 3. From the repository root run `python code/run_all.py`. The scripts run in one Python session because later steps use objects built by earlier ones:
 
 | Script | Step |
@@ -77,6 +77,10 @@ The full run can take several hours, mostly for the nested model tuning and the 
 - World Bank. (2025). *The Global Findex Database 2025* [Data set]. World Bank Microdata Library. https://doi.org/10.48529/bk9n-8r43
 - World Bank. (2026). *World Development Indicators* [Data set]. https://databank.worldbank.org/source/world-development-indicators
 - Kaufmann, D., Kraay, A., & Mastruzzi, M. (2011). The Worldwide Governance Indicators: Methodology and analytical issues. *Hague Journal on the Rule of Law, 3*(2), 220–246. https://doi.org/10.1017/S1876404511200046
+
+## Licence
+
+Derived data, results and figures: CC BY 4.0. Code: MIT. See `LICENSE.md`. To cite this package, use `CITATION.cff` or the DOI above.
 
 ## Terms
 

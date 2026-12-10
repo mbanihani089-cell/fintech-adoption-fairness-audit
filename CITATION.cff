@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+type: dataset
+title: "Replication package: Explainable artificial intelligence for FinTech adoption, consumer segmentation, digital payment behavior and algorithmic fairness in emerging economies"
+version: "1.0"
+date-released: 2026-12-10
+doi: 10.5281/zenodo.25029336
+license: CC-BY-4.0
+repository-code: "https://github.com/mbanihani089-cell/fintech-adoption-fairness-audit"
+authors:
+  - family-names: "Bani Hani"
+    given-names: "Mohammad"
+    affiliation: "Independent Researcher, Amman, Jordan"
+    orcid: "https://orcid.org/0009-0000-6943-1253"
+    email: "mbanihani089@gmail.com"
+keywords: [FinTech adoption, digital payments, explainable artificial intelligence, algorithmic fairness, consumer segmentation, financial inclusion, Global Findex]
+references:
+  - type: article
+    title: "Explainable Artificial Intelligence for FinTech Adoption: Consumer Segmentation, Digital Payment Behavior, and Algorithmic Fairness in Emerging Economies"
+    status: submitted
+    authors:
+      - family-names: "Bani Hani"
+        given-names: "Mohammad"
+        affiliation: "Independent Researcher, Amman, Jordan"
+        orcid: "https://orcid.org/0009-0000-6943-1253"
+  - type: data
+    title: "The Global Findex Database 2025"
+    authors:
+      - name: "World Bank"
+    doi: 10.48529/bk9n-8r43
