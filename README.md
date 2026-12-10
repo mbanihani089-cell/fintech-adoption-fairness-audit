@@ -1,5 +1,7 @@
 # fintech-adoption-fairness-audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25029336.svg)](https://doi.org/10.5281/zenodo.25029336)
+
 Replication materials for:
 
 > Bani Hani, M. (2026). *Explainable Artificial Intelligence for FinTech Adoption: Consumer Segmentation, Digital Payment Behavior, and Algorithmic Fairness in Emerging Economies*. Working paper.
@@ -67,6 +69,8 @@ The full run can take several hours, mostly for the nested model tuning and the 
 `stata/xai_fintech_stata14.do` reproduces Table 5 (coefficients, odds ratios and average marginal effects with country-clustered standard errors), the segment profiles, the scam logit and the regional tables. It needs `analysis/model_data_2024.csv`, written by script 03, and `data/segment_assignments_2024.csv`. The machine-learning parts cannot be run in Stata 14.
 
 ## Sources to cite
+
+- Bani Hani, M. (2026). *Replication materials for "Explainable artificial intelligence for FinTech adoption"* [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.25029336
 
 
 - Klapper, L., Singer, D., Starita, L., & Norris, A. (2025). *The Global Findex Database 2025: Connectivity and financial inclusion in the digital economy*. World Bank. https://doi.org/10.1596/978-1-4648-2204-9
