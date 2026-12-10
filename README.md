@@ -1,6 +1,6 @@
 # fintech-adoption-fairness-audit
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25029336.svg)](https://doi.org/10.5281/zenodo.25029336)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25029644.svg)](https://doi.org/10.5281/zenodo.25029644)
 
 Replication materials for:
 
@@ -70,7 +70,7 @@ The full run can take several hours, mostly for the nested model tuning and the 
 
 ## Sources to cite
 
-- Bani Hani, M. (2026). *Replication materials for "Explainable artificial intelligence for FinTech adoption"* [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.25029336
+- Bani Hani, M. (2026). *Replication materials for "Explainable artificial intelligence for FinTech adoption"* [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.25029644
 
 
 - Klapper, L., Singer, D., Starita, L., & Norris, A. (2025). *The Global Findex Database 2025: Connectivity and financial inclusion in the digital economy*. World Bank. https://doi.org/10.1596/978-1-4648-2204-9
