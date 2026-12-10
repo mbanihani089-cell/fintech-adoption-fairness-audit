@@ -1,0 +1,3 @@
+method,ARI_vs_main,weighted_agreement,distinct_segments_recovered
+k-means without payment channels (10 indicators),0.45435598715837605,0.6990824990010029,4
+Latent class analysis (15 indicators),0.7627199424482267,0.8983431410011371,5

@@ -1,0 +1,9 @@
+step,economy,reason,respondents_removed
+drop economy,Russian Federation,outcome and saving/borrowing not asked,1000
+drop economy,Algeria,payment-channel questions not asked,1007
+drop economy,China,payment-channel questions not asked,4020
+drop economy,Libya,payment-channel questions not asked,1000
+drop economy,Mauritius,payment-channel questions not asked,1000
+drop economy,Ukraine,payment-channel questions not asked,1000
+drop economy,Lesotho,income quintile not available (fairness group),1020
+drop rows with item non-response on core variables,all,"DK/refused or missing on segmentation, fairness or outcome variables",1506

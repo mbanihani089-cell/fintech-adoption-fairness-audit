@@ -1,0 +1,36 @@
+feature,group,mean_abs_shap,share_pct,direction_corr
+Account at financial institution,Access,1.3535,19.8,0.97
+Mobile money account,Access,1.2115,17.7,0.95
+Debit card,Access,0.8339,12.2,0.98
+Saved,Behaviour,0.3341,4.9,0.98
+Utility bill paid from account,Behaviour,0.3299,4.8,0.98
+Domestic remittance via account,Behaviour,0.2558,3.7,0.98
+Age,Demographic,0.2237,3.3,-0.87
+Education level,Demographic,0.1855,2.7,0.95
+Owns a smartphone,Access,0.1782,2.6,0.94
+Used internet (past 7 days),Access,0.1547,2.3,0.96
+Internet users (% pop.),Country,0.1469,2.1,0.68
+Female labour-force participation,Country,0.1331,1.9,0.71
+Wages into an account,Behaviour,0.1294,1.9,0.96
+Bank branches per 100k,Country,0.1221,1.8,0.73
+Borrowed,Behaviour,0.1158,1.7,0.91
+Income quintile,Demographic,0.1133,1.7,0.89
+ATMs per 100k,Country,0.1125,1.6,0.75
+"GDP per capita (log, PPP)",Country,0.1102,1.6,0.76
+Rural,Demographic,0.1068,1.6,-0.92
+Inflation,Country,0.0935,1.4,0.29
+Regulatory quality (WGI),Country,0.0779,1.1,0.76
+Private credit (% GDP),Country,0.0618,0.9,0.29
+In workforce,Demographic,0.0513,0.7,0.89
+Utility bill paid in cash,Behaviour,0.0489,0.7,-0.84
+Owns a mobile phone,Access,0.0441,0.6,0.9
+Government effectiveness (WGI),Country,0.0415,0.6,-0.12
+Farm sales paid in cash,Behaviour,0.0403,0.6,-0.9
+Mobile subscriptions per 100,Country,0.0398,0.6,0.07
+GDP growth,Country,0.0389,0.6,0.14
+Control of corruption (WGI),Country,0.0375,0.5,-0.16
+Rule of law (WGI),Country,0.0369,0.5,0.52
+Wages in cash,Behaviour,0.0301,0.4,-0.86
+Urban population (%),Country,0.03,0.4,-0.51
+Woman,Demographic,0.0216,0.3,-0.13
+Gov. transfer into an account,Behaviour,0.0064,0.1,0.24

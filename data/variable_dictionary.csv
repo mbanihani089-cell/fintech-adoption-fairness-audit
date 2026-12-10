@@ -1,0 +1,55 @@
+variable,label,coding,source
+year,Survey wave,survey wave (2021 or 2024 fieldwork),Global Findex 2025 microdata (recoded)
+economy,Economy,,Global Findex 2025 microdata (recoded)
+economycode,Economy code,,Global Findex 2025 microdata (recoded)
+regionwb,Regional code,,Global Findex 2025 microdata (recoded)
+wpid_random,Gallup World Poll identifier,,Global Findex 2025 microdata (recoded)
+wgt,Weight,,Global Findex 2025 microdata (recoded)
+female,Respondent is female,"1=Female, 0=Male",Global Findex 2025 microdata (recoded)
+age,Respondent age,years (15 to 99+),Global Findex 2025 microdata (recoded)
+educ,Respondent education level,1=Primary education or less; 2=Secondary education; 3=Tertiary education or more,Global Findex 2025 microdata (recoded)
+inc_q,Within-economy household income quintile,1=Poorest 20%; 2=Second 20%; 3=Middle 20%; 4=Fourth 20%; 5=Richest 20%,Global Findex 2025 microdata (recoded)
+poor40,Poorest 40% of households within economy,1=Poorest 40% (income quintile 1-2) within economy,Global Findex 2025 microdata (recoded)
+in_workforce,Respondent is in workforce,"1=In workforce, 0=Out",Global Findex 2025 microdata (recoded)
+rural,Respondent lives in rural area,"1=Rural, 0=Urban (2021: face-to-face interviews only)",Global Findex 2025 microdata (recoded)
+age_group,Age band,age bands from age,Global Findex 2025 microdata (recoded)
+acct_fin,Account at a financial institution (1=yes),,Global Findex 2025 microdata (recoded)
+acct_mobile,Mobile money account (1=yes; 0 also where not offered/asked),,Global Findex 2025 microdata (recoded)
+debit_card,Has a debit card,,Global Findex 2025 microdata (recoded)
+saved,Saved any money in past year,,Global Findex 2025 microdata (recoded)
+borrowed,Borrowed any money in past year,,Global Findex 2025 microdata (recoded)
+wage_digital,Received wages into an account,,Global Findex 2025 microdata (recoded)
+wage_cash,Received wages in cash,,Global Findex 2025 microdata (recoded)
+transfer_digital,Received government transfer into an account,,Global Findex 2025 microdata (recoded)
+agri_cash,Received payment for farm sales in cash,,Global Findex 2025 microdata (recoded)
+utility_digital,Paid utility bill from an account,,Global Findex 2025 microdata (recoded)
+utility_cash,Paid utility bill in cash,,Global Findex 2025 microdata (recoded)
+remit_account,Sent or received domestic remittance via an account,,Global Findex 2025 microdata (recoded)
+has_phone,Owns a mobile phone,,Global Findex 2025 microdata (recoded)
+smartphone,Owns a smartphone,,Global Findex 2025 microdata (recoded)
+internet_7d,Used the internet in the past 7 days,,Global Findex 2025 microdata (recoded)
+has_id,Has a national ID,,Global Findex 2025 microdata (recoded)
+account,Has an account,0=No/DK/Ref; 1=Yes,Global Findex 2025 microdata (recoded)
+dig_account,Has a digitally enabled account,,Global Findex 2025 microdata (recoded)
+merchantpay_dig,OUTCOME: made a digital merchant payment (in store or online) in past year,,Global Findex 2025 microdata (recoded)
+anydigpayment,Made or received any digital payment in past year,,Global Findex 2025 microdata (recoded)
+con21,Received a scam call or text (phone owners),,Global Findex 2025 microdata (recoded)
+con22,Sent money to a scammer (those contacted),,Global Findex 2025 microdata (recoded)
+fin3,Used a card or mobile phone to access account,"1=Yes, 0=No",Global Findex 2025 microdata (recoded)
+gdppc_ppp,"GDP per capita, PPP (WDI)",,World Bank WDI/WGI
+gdp_growth,"GDP growth, annual % (WDI)",,World Bank WDI/WGI
+inflation,"Inflation, consumer prices % (WDI)",,World Bank WDI/WGI
+internet_users_pct,"Individuals using the internet, % (WDI)",,World Bank WDI/WGI
+mobile_subs_per100,Mobile subscriptions per 100 people (WDI),,World Bank WDI/WGI
+private_credit_gdp,"Domestic credit to private sector, % GDP (WDI)",,World Bank WDI/WGI
+bank_branches_per100k,"Commercial bank branches per 100,000 adults (WDI)",,World Bank WDI/WGI
+atms_per100k,"ATMs per 100,000 adults (WDI)",,World Bank WDI/WGI
+urban_pop_pct,"Urban population, % (WDI)",,World Bank WDI/WGI
+female_lfp,"Female labour-force participation, % (WDI)",,World Bank WDI/WGI
+wgi_regulatory_quality,Regulatory quality estimate (WGI),,World Bank WDI/WGI
+wgi_rule_of_law,Rule of law estimate (WGI),,World Bank WDI/WGI
+wgi_gov_effectiveness,Government effectiveness estimate (WGI),,World Bank WDI/WGI
+wgi_control_corruption,Control of corruption estimate (WGI),,World Bank WDI/WGI
+log_gdppc_ppp,"Log of GDP per capita, PPP",,World Bank WDI/WGI
+segment_id,Segment code (this study),,This study (k-means)
+segment,"Consumer segment (k-means, this study)",,This study (k-means)

@@ -1,0 +1,12 @@
+raw/
+findex/
+analysis/
+analysis_v2/
+figures_v2/
+.cache/
+paper/
+__pycache__/
+*.log
+*.tex
+*.pdf
+*.docx

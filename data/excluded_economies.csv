@@ -1,0 +1,16 @@
+economycode,economy,reason
+CMR,Cameroon,3 or more of 14 country indicators missing
+COD,"Congo, Dem. Rep.",3 or more of 14 country indicators missing
+ETH,Ethiopia,3 or more of 14 country indicators missing
+GAB,Gabon,3 or more of 14 country indicators missing
+IRN,"Iran, Islamic Rep.",3 or more of 14 country indicators missing
+VEN,"Venezuela, RB",3 or more of 14 country indicators missing
+XKX,Kosovo,3 or more of 14 country indicators missing
+YEM,"Yemen, Rep.",3 or more of 14 country indicators missing
+RUS,Russian Federation,payment outcome not asked
+DZA,Algeria,payment-channel questions not asked
+CHN,China,payment-channel questions not asked
+LBY,Libya,payment-channel questions not asked
+MUS,Mauritius,payment-channel questions not asked
+UKR,Ukraine,payment-channel questions not asked
+LSO,Lesotho,income quintile not available

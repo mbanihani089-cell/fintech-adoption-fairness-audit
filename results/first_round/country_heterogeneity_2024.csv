@@ -1,0 +1,80 @@
+regionwb,economy,n,merchant_pay_pct,Offline and excluded_pct,Connected but unbanked_pct,"Banked, cash-reliant_pct",Mobile-money users_pct,Digitally integrated_pct,sel_gap_women_pp,sel_gap_poor40_pp,sel_gap_rural_pp
+East Asia & Pacific (excluding high income),Cambodia,999.0,19.8,22.9,46.0,14.5,5.3,11.3,-0.2,-7.8,-28.5
+East Asia & Pacific (excluding high income),Indonesia,1063.0,13.7,23.3,29.0,27.5,2.8,17.4,0.9,-22.6,-7.6
+East Asia & Pacific (excluding high income),Lao PDR,992.0,21.8,29.2,38.1,20.1,0.7,12.0,10.6,-26.0,-33.2
+East Asia & Pacific (excluding high income),Malaysia,982.0,52.6,6.4,11.1,39.1,1.4,41.9,-1.6,-27.0,-8.4
+East Asia & Pacific (excluding high income),Mongolia,997.0,94.9,2.4,2.6,25.1,0.4,69.5,5.3,-15.4,-12.1
+East Asia & Pacific (excluding high income),Philippines,996.0,13.5,25.0,36.3,12.8,15.4,10.5,5.4,-22.5,-25.4
+East Asia & Pacific (excluding high income),Thailand,957.0,51.3,8.8,9.3,37.8,2.8,41.2,-0.9,-27.2,-8.4
+East Asia & Pacific (excluding high income),Viet Nam,993.0,51.2,12.3,19.0,28.1,0.7,39.9,-0.8,-43.9,-10.7
+Europe & Central Asia (excluding high income),Albania,991.0,11.1,17.1,44.6,37.8,0.2,0.3,-3.1,-27.1,-24.3
+Europe & Central Asia (excluding high income),Armenia,987.0,33.8,9.8,29.6,37.5,1.5,21.6,-5.3,-23.4,-10.8
+Europe & Central Asia (excluding high income),Azerbaijan,989.0,34.3,11.3,39.1,37.7,0.6,11.2,-15.1,-26.8,-26.2
+Europe & Central Asia (excluding high income),Bosnia and Herzegovina,932.0,31.9,13.5,18.5,51.4,0.0,16.5,-11.6,-25.6,-20.2
+Europe & Central Asia (excluding high income),Bulgaria,973.0,55.3,11.3,7.2,61.6,0.0,20.0,-4.0,-17.4,-13.6
+Europe & Central Asia (excluding high income),Georgia,979.0,48.0,9.5,21.5,47.5,0.1,21.4,1.0,-24.4,-22.2
+Europe & Central Asia (excluding high income),Kazakhstan,915.0,71.7,9.0,11.1,23.2,1.4,55.3,-1.8,-5.9,-15.9
+Europe & Central Asia (excluding high income),Kyrgyz Republic,952.0,44.6,6.1,26.4,27.2,2.2,38.1,-0.0,-23.9,-10.5
+Europe & Central Asia (excluding high income),Moldova,964.0,38.4,19.2,29.9,40.4,0.3,10.2,-7.4,-26.7,-39.1
+Europe & Central Asia (excluding high income),Montenegro,986.0,36.6,13.8,22.3,53.4,0.0,10.6,-9.8,-20.8,-8.4
+Europe & Central Asia (excluding high income),North Macedonia,990.0,52.5,11.5,12.9,53.9,0.1,21.5,-9.0,-32.7,-19.2
+Europe & Central Asia (excluding high income),Serbia,968.0,54.7,10.9,12.0,54.1,0.1,23.0,-7.8,-32.1,-17.3
+Europe & Central Asia (excluding high income),Tajikistan,975.0,16.5,31.0,30.8,16.8,2.6,18.8,-11.2,-8.8,-0.6
+Europe & Central Asia (excluding high income),Turkiye,978.0,52.0,5.5,15.2,40.9,0.7,37.6,-28.5,-29.2,-23.3
+Europe & Central Asia (excluding high income),Uzbekistan,989.0,38.1,21.1,26.6,45.7,0.4,6.1,1.5,-14.5,-11.9
+Latin America & Caribbean (excluding high income),Argentina,979.0,60.8,11.2,14.7,25.5,6.4,42.2,4.0,-17.6,-12.4
+Latin America & Caribbean (excluding high income),Belize,501.0,24.9,14.0,23.9,35.8,4.0,22.3,-9.8,-14.7,-8.9
+Latin America & Caribbean (excluding high income),Bolivia,972.0,20.7,21.3,31.9,21.9,4.4,20.4,-5.2,-22.3,-22.9
+Latin America & Caribbean (excluding high income),Brazil,967.0,60.7,10.2,10.5,25.6,1.1,52.6,-4.7,-18.7,-13.4
+Latin America & Caribbean (excluding high income),Colombia,975.0,26.4,18.2,39.7,15.6,9.5,17.1,-12.6,-31.0,-17.1
+Latin America & Caribbean (excluding high income),Costa Rica,968.0,47.9,11.7,21.9,46.9,0.2,19.3,-7.4,-28.4,-5.5
+Latin America & Caribbean (excluding high income),Dominican Republic,953.0,28.7,13.4,28.6,33.3,3.5,21.2,-10.5,-32.4,-11.3
+Latin America & Caribbean (excluding high income),Ecuador,988.0,20.9,19.0,27.3,35.8,0.4,17.5,-12.2,-25.5,-10.3
+Latin America & Caribbean (excluding high income),El Salvador,983.0,10.1,18.4,48.4,23.5,0.4,9.4,-7.5,-15.7,-11.4
+Latin America & Caribbean (excluding high income),Guatemala,979.0,5.7,27.9,45.4,19.1,0.8,6.7,-5.2,-6.9,-8.4
+Latin America & Caribbean (excluding high income),Honduras,982.0,10.2,24.3,40.9,20.2,5.9,8.7,-8.1,-7.0,-9.3
+Latin America & Caribbean (excluding high income),Mexico,1036.0,26.2,23.1,30.7,28.8,1.4,15.9,-14.0,-28.0,-15.4
+Latin America & Caribbean (excluding high income),Nicaragua,1097.0,5.2,26.0,55.7,10.1,3.5,4.7,-1.8,-6.4,-4.2
+Latin America & Caribbean (excluding high income),Paraguay,992.0,26.2,11.5,41.4,20.4,8.6,18.1,-6.8,-29.5,-11.8
+Latin America & Caribbean (excluding high income),Peru,986.0,33.0,22.3,28.5,14.7,6.9,27.5,-12.4,-30.8,-13.7
+Middle East & North Africa (excluding high income),"Egypt, Arab Rep.",999.0,5.3,32.4,33.6,23.7,5.1,5.2,-10.6,-15.8,-10.1
+Middle East & North Africa (excluding high income),Iraq,948.0,10.7,25.3,47.9,16.2,1.4,9.2,-12.5,-13.4,-12.9
+Middle East & North Africa (excluding high income),Jordan,987.0,12.8,16.2,46.1,20.6,5.0,12.1,-13.5,-23.5,-8.3
+Middle East & North Africa (excluding high income),Lebanon,1004.0,4.1,8.0,74.7,13.4,1.2,2.8,-4.0,-2.5,1.5
+Middle East & North Africa (excluding high income),Morocco,993.0,9.6,27.1,41.1,26.5,1.3,4.0,-8.1,-15.7,-12.4
+Middle East & North Africa (excluding high income),Tunisia,998.0,4.9,28.6,39.8,28.4,0.7,2.4,-2.4,-11.3,-9.5
+Middle East & North Africa (excluding high income),West Bank and Gaza,986.0,8.2,7.7,58.5,28.7,0.8,4.4,-4.3,-12.5,-3.6
+South Asia,Bangladesh,991.0,2.8,53.6,25.0,6.2,8.0,7.1,-6.3,-9.3,-4.0
+South Asia,India,2992.0,18.3,48.9,11.0,21.4,2.5,16.2,-18.2,-24.5,-14.8
+South Asia,Nepal,988.0,9.4,39.0,28.0,21.3,5.1,6.6,-7.2,-11.1,-19.7
+South Asia,Pakistan,985.0,4.4,62.2,19.1,4.2,6.1,8.5,-15.5,-11.0,-6.2
+South Asia,Sri Lanka,991.0,14.8,43.7,10.7,36.4,1.5,7.7,-4.4,-21.7,-10.3
+Sub-Saharan Africa (excluding high income),Benin,1000.0,6.8,41.9,10.6,2.6,41.3,3.6,-4.4,-12.3,-12.5
+Sub-Saharan Africa (excluding high income),Botswana,985.0,26.0,31.3,13.3,9.7,23.6,22.2,-3.6,-26.9,-9.7
+Sub-Saharan Africa (excluding high income),Burkina Faso,1000.0,12.0,39.6,12.4,3.0,36.9,8.1,-8.3,-10.6,-15.5
+Sub-Saharan Africa (excluding high income),Chad,966.0,4.8,75.9,4.2,1.6,15.2,3.2,-5.2,-1.7,-13.3
+Sub-Saharan Africa (excluding high income),Comoros,917.0,6.8,43.0,28.0,13.8,9.8,5.5,-5.3,-4.3,4.3
+Sub-Saharan Africa (excluding high income),"Congo, Rep.",992.0,10.0,42.5,9.3,2.5,42.0,3.8,-13.5,-14.2,-16.5
+Sub-Saharan Africa (excluding high income),Cote d'Ivoire,986.0,9.3,31.5,12.3,1.7,44.4,10.1,-11.2,-19.0,-26.8
+Sub-Saharan Africa (excluding high income),Eswatini,1012.0,18.6,23.9,14.7,10.5,27.9,23.0,-3.8,-21.9,
+Sub-Saharan Africa (excluding high income),"Gambia, The",970.0,3.3,31.9,33.7,12.8,14.8,6.8,1.6,-6.6,-15.0
+Sub-Saharan Africa (excluding high income),Ghana,984.0,27.2,19.2,3.3,2.3,53.9,21.3,-17.6,-38.9,-12.5
+Sub-Saharan Africa (excluding high income),Guinea,994.0,8.5,52.9,11.0,2.3,29.7,4.1,-6.9,-5.9,-4.7
+Sub-Saharan Africa (excluding high income),Kenya,998.0,55.8,14.8,5.2,1.9,45.0,33.0,-16.3,-33.4,-24.5
+Sub-Saharan Africa (excluding high income),Liberia,999.0,6.5,41.9,7.2,1.4,46.0,3.4,-7.7,-7.7,-13.9
+Sub-Saharan Africa (excluding high income),Madagascar,990.0,2.4,76.5,4.5,1.7,15.9,1.3,-2.3,-0.6,-2.4
+Sub-Saharan Africa (excluding high income),Malawi,997.0,10.5,50.7,3.6,0.7,42.0,2.8,-5.4,-7.6,-3.9
+Sub-Saharan Africa (excluding high income),Mali,999.0,10.2,29.6,18.3,4.2,39.9,7.9,-7.9,-9.3,-22.2
+Sub-Saharan Africa (excluding high income),Mauritania,990.0,11.8,35.7,36.5,11.7,10.4,5.8,-2.4,-7.1,-9.2
+Sub-Saharan Africa (excluding high income),Mozambique,991.0,18.7,52.0,3.3,3.3,29.2,12.2,-11.7,-14.0,-20.6
+Sub-Saharan Africa (excluding high income),Namibia,980.0,39.3,29.2,8.7,12.1,18.2,31.7,1.0,-30.1,-20.6
+Sub-Saharan Africa (excluding high income),Niger,994.0,2.4,75.3,12.9,1.5,8.2,2.1,-2.4,1.5,0.9
+Sub-Saharan Africa (excluding high income),Nigeria,977.0,28.4,36.8,2.6,21.0,16.7,22.9,-12.1,-21.1,-9.3
+Sub-Saharan Africa (excluding high income),Senegal,993.0,37.3,14.2,10.9,5.6,39.5,29.8,-18.2,-21.3,-22.8
+Sub-Saharan Africa (excluding high income),Sierra Leone,973.0,5.3,51.6,8.9,1.8,32.4,5.2,-0.7,-9.9,-9.1
+Sub-Saharan Africa (excluding high income),South Africa,944.0,46.5,17.5,11.4,38.1,7.4,25.7,-8.8,-28.6,-15.1
+Sub-Saharan Africa (excluding high income),Tanzania,996.0,3.9,47.0,4.0,3.9,36.0,9.2,-3.8,-19.1,-23.3
+Sub-Saharan Africa (excluding high income),Togo,989.0,13.8,34.6,12.9,4.2,35.8,12.6,-14.1,-20.6,-19.2
+Sub-Saharan Africa (excluding high income),Uganda,990.0,11.5,26.0,1.1,1.2,60.6,11.1,-13.8,-19.5,-25.7
+Sub-Saharan Africa (excluding high income),Zambia,991.0,19.4,28.8,4.0,1.7,52.1,13.4,-6.4,-26.9,-13.2
+Sub-Saharan Africa (excluding high income),Zimbabwe,997.0,29.2,35.1,21.9,5.6,26.0,11.5,-5.4,-18.6,-13.4

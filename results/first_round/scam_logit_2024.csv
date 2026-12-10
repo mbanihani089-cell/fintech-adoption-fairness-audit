@@ -1,0 +1,5 @@
+,coef,se,p,odds_ratio
+C(seg)[T.Connected but unbanked],0.2401,0.0691,0.0005,1.2714
+"C(seg)[T.Banked, cash-reliant]",0.5549,0.0694,0.0,1.7417
+C(seg)[T.Mobile-money users],0.7127,0.0556,0.0,2.0394
+C(seg)[T.Digitally integrated],1.0998,0.0731,0.0,3.0036
